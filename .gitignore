@@ -1,0 +1,204 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# Dataset Files
+*.csv
+*.tsv
+*.json
+*.jsonl
+3DdatasetsCombined.csv
+combined_dataset.csv
+*dataset*.csv
+*Dataset*.csv
+
+# Model Checkpoints and Weights
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.safetensors
+checkpoint-*/
+checkpoints/
+models/saved_models/
+saved_models/
+model_weights/
+*.h5
+*.pb
+
+# LoRA Adapters
+adapter_config.json
+adapter_model.bin
+adapter_model.safetensors
+lora_adapters/
+adapters/
+
+# Hugging Face Cache
+.cache/
+cache/
+huggingface_cache/
+transformers_cache/
+
+# API Keys and Credentials
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+secrets.json
+credentials.json
+config.ini
+api_keys.txt
+
+# Logs
+*.log
+logs/
+*.out
+*.err
+wandb/
+tensorboard/
+runs/
+
+# Results and Outputs
+results/
+outputs/
+output/
+predictions/
+*.csv.results
+evaluation_results/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*.ipynb
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+.idea_modules/
+
+# VS Code
+.vscode/
+*.code-workspace
+.history/
+
+# Spyder
+.spyderproject
+.spyproject
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# PyTorch
+*.pth.tar
+
+# TensorFlow
+*.tfevents.*
+
+# Temporary Files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.*.sw?
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+.hypothesis/
+.tox/
+
+# Documentation
+docs/_build/
+site/
+
+# Compiled files
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# Large files (Git LFS)
+*.tar.gz
+*.zip
+*.rar
+*.7z
+
+# Pickle files (can contain large data)
+*.pkl
+*.pickle
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup files
+*.bak
+*.backup
+
+# Configuration files with sensitive data
+production_config.json
+staging_config.json
+
+# API response caches
+api_cache/
+.api_cache/
+
+# Experiment tracking
+experiments/
+mlruns/
+
+3DatasetsCombined.csv
